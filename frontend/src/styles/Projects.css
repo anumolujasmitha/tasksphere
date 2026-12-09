@@ -1,0 +1,257 @@
+
+.projects-page {
+    min-height: 100vh;
+    padding: 40px;
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+    color: #252b42;
+}
+
+.projects-header {
+    margin-bottom: 25px;
+}
+
+.projects-header h1 {
+    color: #253b80;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.projects-header p {
+    color: #777;
+}
+
+.project-form-container {
+    background: white;
+    max-width: 650px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.projects-page h2 {
+    color: #253b80;
+    margin-bottom: 20px;
+}
+
+.project-form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.projects-page label {
+    font-weight: bold;
+}
+
+.projects-page input,
+.projects-page textarea,
+.projects-page select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d5d9e5;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.projects-page textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.projects-page input:focus,
+.projects-page textarea:focus,
+.projects-page select:focus {
+    outline: none;
+    border-color: #4568d4;
+}
+
+.projects-page button {
+    background: #3457c5;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.projects-page button:hover {
+    background: #243f9b;
+}
+
+.projects-page .cancel-btn {
+    background: #777;
+}
+
+.projects-page .cancel-btn:hover {
+    background: #555;
+}
+
+.project-message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #253b80;
+}
+
+.all-projects {
+    margin-top: 40px;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #4568d4;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.project-card h3 {
+    color: #253b80;
+    font-size: 20px;
+}
+
+.project-card p {
+    color: #555;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.project-status {
+    font-weight: bold;
+}
+
+.project-status.planned {
+    color: #d18b16;
+}
+
+.project-status.in_progress {
+    color: #3457c5;
+}
+
+.project-status.completed {
+    color: #16864b;
+}
+
+.project-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.projects-page .delete-btn {
+    background: #dc3545;
+}
+
+.projects-page .delete-btn:hover {
+    background: #b52a37;
+}
+
+@media (max-width: 600px) {
+    .projects-page {
+        padding: 20px;
+    }
+
+    .projects-header h1 {
+        font-size: 25px;
+    }
+
+    .project-form-container {
+        padding: 20px;
+    }
+}
+
+/* PROJECT PROGRESS */
+
+.project-progress {
+    margin-top: 18px;
+    padding: 15px;
+    background: #f5f7fb;
+    border-radius: 10px;
+}
+
+.project-progress h4 {
+    margin: 0 0 12px;
+    font-size: 17px;
+}
+
+.progress-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 12px;
+    background: #dce2eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #219653;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.progress-percentage {
+    margin: 8px 0 0;
+    font-weight: bold;
+    text-align: right;
+    color: #219653;
+}
+
+/* PROJECT PAGINATION */
+
+.project-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.project-pagination button {
+    padding: 9px 14px;
+    border: 1px solid #d0d5dd;
+    border-radius: 6px;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.project-pagination button:hover:not(:disabled) {
+    background: #e8efff;
+}
+
+.project-pagination button.active-page {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.project-pagination button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.project-page-info {
+    text-align: center;
+    margin-top: 12px;
+    color: #666;
+    font-size: 14px;
+}

@@ -1,0 +1,334 @@
+
+.employee-performance-page {
+    padding: 25px;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+.employee-performance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.employee-performance-header h1 {
+    margin: 0 0 8px;
+    color: #1e293b;
+    font-size: 27px;
+}
+
+.employee-performance-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.employee-performance-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.employee-performance-actions button {
+    padding: 10px 17px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.employee-performance-actions button:hover {
+    background: #1d4ed8;
+}
+
+.employee-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.employee-summary-card {
+    padding: 22px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-left: 4px solid #2563eb;
+}
+
+.employee-summary-card h3 {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.employee-summary-card p {
+    margin: 13px 0 0;
+    color: #1e293b;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.employee-summary-card.overdue-summary {
+    border-left-color: #dc2626;
+}
+
+.employee-overall-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.employee-overall-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.employee-overall-heading h2 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 19px;
+}
+
+.employee-overall-heading strong {
+    color: #2563eb;
+    font-size: 24px;
+}
+
+.employee-progress-track {
+    width: 100%;
+    height: 11px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.employee-progress-fill {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.employee-overall-card > p {
+    margin: 12px 0 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.employee-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.employee-list-header h2 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 21px;
+}
+
+.employee-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.employee-filters input,
+.employee-filters select {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    color: #334155;
+    outline: none;
+}
+
+.employee-filters input:focus,
+.employee-filters select:focus {
+    border-color: #2563eb;
+}
+
+.employee-performance-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 20px;
+}
+
+.employee-performance-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.employee-performance-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.09);
+}
+
+.employee-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 23px;
+}
+
+.employee-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #1d4ed8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.employee-card-heading h3 {
+    margin: 0 0 5px;
+    color: #1e293b;
+    font-size: 17px;
+}
+
+.employee-card-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.employee-completion {
+    margin-bottom: 22px;
+}
+
+.employee-completion > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.employee-completion span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.employee-completion strong {
+    color: #2563eb;
+}
+
+.employee-task-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.employee-task-stats > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 11px;
+    background: #f8fafc;
+    border-radius: 7px;
+}
+
+.employee-task-stats span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.employee-task-stats strong {
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.employee-task-stats .completed-text {
+    color: #16a34a;
+}
+
+.employee-task-stats .pending-text {
+    color: #d97706;
+}
+
+.employee-task-stats .overdue-text {
+    color: #dc2626;
+}
+
+.employee-empty {
+    padding: 45px 20px;
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+}
+
+.employee-empty h3 {
+    color: #334155;
+}
+
+.employee-empty p {
+    color: #64748b;
+}
+
+.employee-error {
+    margin-bottom: 20px;
+    padding: 13px;
+    background: #fee2e2;
+    color: #b91c1c;
+    border-radius: 7px;
+}
+
+.loading-message {
+    padding: 40px;
+    text-align: center;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .employee-performance-page {
+        padding: 15px;
+    }
+
+    .employee-performance-header h1 {
+        font-size: 22px;
+    }
+
+    .employee-performance-actions {
+        width: 100%;
+    }
+
+    .employee-performance-actions button {
+        flex: 1;
+    }
+
+    .employee-filters {
+        width: 100%;
+    }
+
+    .employee-filters input,
+    .employee-filters select {
+        width: 100%;
+    }
+
+    .employee-overall-heading h2 {
+        font-size: 16px;
+    }
+}

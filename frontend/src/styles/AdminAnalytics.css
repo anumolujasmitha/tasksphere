@@ -1,0 +1,146 @@
+
+.admin-analytics-container {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.analytics-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.analytics-header h1 {
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.analytics-header p {
+    color: #64748b;
+}
+
+.analytics-header button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.analytics-header button:hover {
+    background: #1d4ed8;
+}
+
+.admin-analytics-container h2 {
+    color: #1e293b;
+    margin: 30px 0 18px;
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.analytics-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #64748b;
+}
+
+.analytics-card h3 {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.analytics-card p {
+    color: #1e293b;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.active-card {
+    border-left-color: #16a34a;
+}
+
+.inactive-card {
+    border-left-color: #dc2626;
+}
+
+.project-card {
+    border-left-color: #7c3aed;
+}
+
+.completed-card {
+    border-left-color: #16a34a;
+}
+
+.pending-card {
+    border-left-color: #f59e0b;
+}
+
+.progress-card {
+    border-left-color: #2563eb;
+}
+
+.analytics-progress-section {
+    background: white;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.analytics-progress-section h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.analytics-progress-bar {
+    width: 100%;
+    height: 18px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.analytics-progress-fill {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.analytics-loading,
+.analytics-error {
+    padding: 40px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.analytics-error {
+    color: #dc2626;
+}
+
+@media (max-width: 600px) {
+    .admin-analytics-container {
+        padding: 15px;
+    }
+
+    .analytics-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+}

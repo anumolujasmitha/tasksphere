@@ -1,0 +1,163 @@
+
+.team-management-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+.team-management-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.team-management-header h1 {
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.team-management-header p {
+    color: #64748b;
+}
+
+.team-management-page button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.team-management-page button:hover {
+    background: #1d4ed8;
+}
+
+.team-management-page button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.team-management-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.team-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.team-card h2 {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.team-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.team-card label {
+    font-weight: 600;
+    color: #334155;
+}
+
+.team-card input,
+.team-card textarea,
+.team-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+.team-card input:focus,
+.team-card textarea:focus,
+.team-card select:focus {
+    border-color: #2563eb;
+}
+
+.team-card textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.team-list-card {
+    margin-bottom: 25px;
+}
+
+.team-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.team-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    flex-wrap: wrap;
+}
+
+.team-item h3 {
+    color: #1e293b;
+    margin-bottom: 6px;
+}
+
+.team-item p {
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.team-item small {
+    display: block;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.team-message {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 13px 16px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+}
+
+.team-management-page .remove-member-button {
+    background: #dc2626;
+}
+
+.team-management-page .remove-member-button:hover {
+    background: #b91c1c;
+}
+
+@media (max-width: 768px) {
+    .team-management-page {
+        padding: 18px;
+    }
+
+    .team-management-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-management-header {
+        align-items: flex-start;
+    }
+}

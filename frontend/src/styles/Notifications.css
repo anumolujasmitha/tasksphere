@@ -1,0 +1,145 @@
+
+.notifications-page {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.notifications-header h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.notifications-header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.mark-all-button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.mark-all-button:hover {
+    background: #1d4ed8;
+}
+
+.mark-all-button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.notification-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.notification-card.unread {
+    border-left: 5px solid #2563eb;
+    background: #eff6ff;
+}
+
+.notification-card.read {
+    border-left: 5px solid #cbd5e1;
+}
+
+.notification-icon {
+    font-size: 25px;
+    min-width: 35px;
+}
+
+.notification-content {
+    flex: 1;
+}
+
+.notification-content p {
+    color: #1e293b;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.notification-content small {
+    display: block;
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.mark-read-button {
+    background: #059669;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.mark-read-button:hover {
+    background: #047857;
+}
+
+.empty-notifications {
+    text-align: center;
+    background: white;
+    padding: 60px 20px;
+    border-radius: 10px;
+    color: #64748b;
+}
+
+.empty-notifications h2 {
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.notification-error {
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .notifications-page {
+        padding: 15px;
+    }
+
+    .notifications-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .notification-card {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .mark-read-button {
+        margin-left: 50px;
+    }
+}

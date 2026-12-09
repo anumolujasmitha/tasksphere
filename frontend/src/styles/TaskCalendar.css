@@ -1,0 +1,341 @@
+
+.task-calendar-container {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+    color: #263451;
+}
+
+/* Header */
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.calendar-header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #202b46;
+}
+
+.calendar-header p {
+    margin-top: 8px;
+    color: #718096;
+}
+
+.calendar-header button,
+.calendar-actions button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    background: #3346a8;
+    color: white;
+    cursor: pointer;
+}
+
+.calendar-header button:hover,
+.calendar-actions button:hover {
+    background: #263789;
+}
+
+/* Summary cards */
+.calendar-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.calendar-summary-card {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.calendar-summary-card h3 {
+    margin: 0 0 10px;
+    color: #718096;
+    font-size: 14px;
+}
+
+.calendar-summary-card p {
+    margin: 0;
+    font-size: 25px;
+    font-weight: bold;
+    color: #3346a8;
+}
+
+/* Calendar */
+.calendar-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.calendar-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.calendar-actions h2 {
+    margin: 0;
+    font-size: 21px;
+    color: #263451;
+}
+
+.calendar-navigation {
+    display: flex;
+    gap: 8px;
+}
+
+/* Weekday headings */
+.calendar-weekdays,
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.calendar-weekdays {
+    margin-bottom: 8px;
+}
+
+.calendar-weekdays div {
+    text-align: center;
+    padding: 12px 4px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #64748b;
+    background: #f1f4fa;
+    border-radius: 6px;
+}
+
+/* Date cells */
+.calendar-day {
+    min-height: 115px;
+    padding: 9px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: 0.2s;
+    overflow: hidden;
+}
+
+.calendar-day:hover {
+    border-color: #5268d5;
+    background: #f8faff;
+}
+
+.calendar-day.empty {
+    background: #f8fafc;
+    cursor: default;
+    border-color: transparent;
+}
+
+.calendar-day.today {
+    border: 2px solid #5268d5;
+}
+
+.calendar-day.selected {
+    background: #edf1ff;
+    border: 2px solid #3346a8;
+}
+
+.calendar-day-number {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #263451;
+}
+
+/* Task indicators */
+.calendar-task {
+    padding: 4px 6px;
+    margin-bottom: 4px;
+    border-radius: 4px;
+    font-size: 11px;
+    line-height: 1.3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calendar-task.todo {
+    background: #fff0c2;
+    color: #946200;
+}
+
+.calendar-task.in-progress {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.calendar-task.done {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.calendar-task.overdue {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.calendar-more {
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+/* Selected date task list */
+.selected-date-tasks {
+    margin-top: 25px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.selected-date-tasks h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    color: #263451;
+    font-size: 20px;
+}
+
+.selected-task-card {
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.selected-task-card h3 {
+    margin: 0 0 8px;
+    color: #3346a8;
+    font-size: 16px;
+}
+
+.selected-task-card p {
+    margin: 6px 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.selected-task-card.todo {
+    border-left: 4px solid #eab308;
+}
+
+.selected-task-card.in-progress {
+    border-left: 4px solid #3b82f6;
+}
+
+.selected-task-card.done {
+    border-left: 4px solid #22c55e;
+}
+
+.selected-task-card.overdue {
+    border-left: 4px solid #ef4444;
+}
+
+.calendar-empty {
+    text-align: center;
+    padding: 25px;
+    color: #8792a5;
+}
+
+/* Tasks without deadlines */
+.no-deadline-section {
+    margin-top: 20px;
+    padding: 18px;
+    background: white;
+    border-radius: 10px;
+}
+
+.no-deadline-section h3 {
+    margin-top: 0;
+    color: #263451;
+}
+
+.no-deadline-section p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+    .calendar-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .calendar-day {
+        min-height: 95px;
+    }
+}
+
+@media (max-width: 600px) {
+    .task-calendar-container {
+        padding: 15px;
+    }
+
+    .calendar-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .calendar-summary {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .calendar-container {
+        padding: 10px;
+    }
+
+    .calendar-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .calendar-weekdays,
+    .calendar-grid {
+        gap: 3px;
+    }
+
+    .calendar-weekdays div {
+        font-size: 10px;
+        padding: 8px 2px;
+    }
+
+    .calendar-day {
+        min-height: 75px;
+        padding: 4px;
+    }
+
+    .calendar-day-number {
+        font-size: 12px;
+    }
+
+    .calendar-task {
+        font-size: 9px;
+        padding: 3px;
+    }
+
+    .calendar-more {
+        font-size: 9px;
+    }
+
+    .selected-date-tasks {
+        padding: 14px;
+    }
+}
